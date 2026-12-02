@@ -6,7 +6,7 @@
 Summary:	DSO module for the apache web server
 Name:		apache-%{mod_name}
 Version:	0.1.2
-Release:	17
+Release:	18
 Group:		System/Servers
 License:	GPL
 URL:		https://spam-die.sourceforge.net/
